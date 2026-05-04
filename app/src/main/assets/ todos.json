@@ -1,0 +1,17 @@
+[
+  {
+    "title": "Купить молоко",
+    "description": "2 литра, обезжиренное",
+    "isCompleted": false
+  },
+  {
+    "title": "Познакомить маме",
+    "description": "Срочно про выходные",
+    "isCompleted": true
+  },
+  {
+    "title": "Сделать ДЗ по Android",
+    "description": "Clean Architecture + Compose",
+    "isCompleted": false
+  }
+]
